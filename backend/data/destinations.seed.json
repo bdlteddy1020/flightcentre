@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bali",
+    "name": "Bali",
+    "country": "Indonesia",
+    "city": "Denpasar",
+    "lat": -8.3405,
+    "lng": 115.0920,
+    "summary": "Bali blends lush rice terraces, beach clubs, and temple culture into an easy, affordable island escape.",
+    "image": "https://placehold.co/600x400?text=Bali",
+    "priceIndicative": "From $1,199 AUD per person, 7 nights incl. flights",
+    "bestSeason": "April to October (dry season)",
+    "highlights": ["Ubud rice terraces", "Uluwatu clifftop temples", "Seminyak beach clubs"],
+    "aliases": ["bali", "denpasar", "ubud", "seminyak"]
+  },
+  {
+    "id": "phuket",
+    "name": "Phuket",
+    "country": "Thailand",
+    "city": "Phuket City",
+    "lat": 7.8804,
+    "lng": 98.3923,
+    "summary": "Phuket pairs postcard beaches with vibrant night markets and easy day trips to the Phi Phi Islands.",
+    "image": "https://placehold.co/600x400?text=Phuket",
+    "priceIndicative": "From $1,349 AUD per person, 7 nights incl. flights",
+    "bestSeason": "November to April (dry season)",
+    "highlights": ["Phi Phi Islands day trip", "Patong night markets", "Big Buddha viewpoint"],
+    "aliases": ["phuket", "patong"]
+  },
+  {
+    "id": "fiji",
+    "name": "Fiji",
+    "country": "Fiji",
+    "city": "Nadi",
+    "lat": -17.7134,
+    "lng": 178.0650,
+    "summary": "Fiji is all overwater bungalows, coral reefs, and warm island hospitality across the Mamanuca islands.",
+    "image": "https://placehold.co/600x400?text=Fiji",
+    "priceIndicative": "From $1,599 AUD per person, 7 nights incl. flights",
+    "bestSeason": "May to October (dry season)",
+    "highlights": ["Mamanuca island hopping", "Snorkelling the Coral Coast", "Overwater bungalow resorts"],
+    "aliases": ["fiji", "nadi", "mamanuca"]
+  }
+]
