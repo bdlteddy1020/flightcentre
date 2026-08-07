@@ -27,8 +27,40 @@ const RecenterOnSelection = ({ destinations }) => {
   return null;
 };
 
+// Lives inside <MapContainer>; whenever the category menu selection changes, frames the map
+// around every matching destination (or the single destination, or the full world if cleared).
+const FitToCategory = ({ selectedCategory, visibleDestinations }) => {
+  const map = useMap();
+  const lastCategoryRef = useRef(null);
+
+  useEffect(() => {
+    if (selectedCategory === lastCategoryRef.current) return;
+    lastCategoryRef.current = selectedCategory;
+
+    if (!selectedCategory) {
+      map.flyTo(PACIFIC_CENTER, DEFAULT_ZOOM, { duration: 1.2 });
+      return;
+    }
+    if (visibleDestinations.length === 0) return;
+
+    map.closePopup();
+
+    if (visibleDestinations.length === 1) {
+      const [destination] = visibleDestinations;
+      map.flyTo([destination.lat, destination.lng], RECENTER_ZOOM, { duration: 1.2 });
+      return;
+    }
+
+    const bounds = visibleDestinations.map((d) => [d.lat, d.lng]);
+    map.flyToBounds(bounds, { padding: [60, 60], maxZoom: RECENTER_ZOOM, duration: 1.2 });
+  }, [selectedCategory, visibleDestinations, map]);
+
+  return null;
+};
+
 const MapView = () => {
   const { destinations, loading, error } = useDestinations();
+  const { selectedCategory } = useSession();
 
   if (error) {
     return (
@@ -37,6 +69,12 @@ const MapView = () => {
       </div>
     );
   }
+
+  const visibleDestinations = selectedCategory
+    ? destinations.filter(
+        (d) => d.category === selectedCategory || d.tags?.includes(selectedCategory),
+      )
+    : destinations;
 
   return (
     <MapContainer
@@ -49,13 +87,17 @@ const MapView = () => {
       doubleClickZoom
     >
       <TileLayer
-        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+        url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
+        subdomains="abcd"
       />
-      {!loading && destinations.map((destination) => (
+      {!loading && visibleDestinations.map((destination) => (
         <MapMarker key={destination.id} destination={destination} />
       ))}
       {!loading && <RecenterOnSelection destinations={destinations} />}
+      {!loading && (
+        <FitToCategory selectedCategory={selectedCategory} visibleDestinations={visibleDestinations} />
+      )}
     </MapContainer>
   );
 };

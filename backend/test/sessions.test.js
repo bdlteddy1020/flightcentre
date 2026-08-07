@@ -14,6 +14,8 @@ describe('session lifecycle', () => {
 
     const endRes = await request(app).patch(`/api/sessions/${sessionId}/end`);
     expect(endRes.status).toBe(200);
+    expect(endRes.body.summary).toBeDefined();
+    expect(endRes.body.summary.sessionId).toBe(sessionId);
 
     const afterEndRes = await request(app).get(`/api/chatbot/history/${sessionId}`);
     expect(afterEndRes.status).toBe(404);

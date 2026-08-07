@@ -5,13 +5,27 @@
     "country": "Indonesia",
     "city": "Denpasar",
     "lat": -8.3405,
-    "lng": 115.0920,
+    "lng": 115.092,
     "summary": "Bali blends lush rice terraces, beach clubs, and temple culture into an easy, affordable island escape.",
-    "image": "https://placehold.co/600x400?text=Bali",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Uluwatu_-_panoramio.jpg",
     "priceIndicative": "From $1,199 AUD per person, 7 nights incl. flights",
     "bestSeason": "April to October (dry season)",
-    "highlights": ["Ubud rice terraces", "Uluwatu clifftop temples", "Seminyak beach clubs"],
-    "aliases": ["bali", "denpasar", "ubud", "seminyak"]
+    "highlights": [
+      "Ubud rice terraces",
+      "Uluwatu clifftop temples",
+      "Seminyak beach clubs"
+    ],
+    "aliases": [
+      "bali",
+      "denpasar",
+      "ubud",
+      "seminyak"
+    ],
+    "category": "beach",
+    "tags": [
+      "culture"
+    ],
+    "topPick": true
   },
   {
     "id": "phuket",
@@ -21,11 +35,21 @@
     "lat": 7.8804,
     "lng": 98.3923,
     "summary": "Phuket pairs postcard beaches with vibrant night markets and easy day trips to the Phi Phi Islands.",
-    "image": "https://placehold.co/600x400?text=Phuket",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/KohPhiPhi.JPG/960px-KohPhiPhi.JPG",
     "priceIndicative": "From $1,349 AUD per person, 7 nights incl. flights",
     "bestSeason": "November to April (dry season)",
-    "highlights": ["Phi Phi Islands day trip", "Patong night markets", "Big Buddha viewpoint"],
-    "aliases": ["phuket", "patong"]
+    "highlights": [
+      "Phi Phi Islands day trip",
+      "Patong night markets",
+      "Big Buddha viewpoint"
+    ],
+    "aliases": [
+      "phuket",
+      "patong"
+    ],
+    "category": "beach",
+    "tags": [],
+    "topPick": false
   },
   {
     "id": "fiji",
@@ -33,12 +57,416 @@
     "country": "Fiji",
     "city": "Nadi",
     "lat": -17.7134,
-    "lng": 178.0650,
+    "lng": 178.065,
     "summary": "Fiji is all overwater bungalows, coral reefs, and warm island hospitality across the Mamanuca islands.",
-    "image": "https://placehold.co/600x400?text=Fiji",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Mamanuca.jpg/960px-Mamanuca.jpg",
     "priceIndicative": "From $1,599 AUD per person, 7 nights incl. flights",
     "bestSeason": "May to October (dry season)",
-    "highlights": ["Mamanuca island hopping", "Snorkelling the Coral Coast", "Overwater bungalow resorts"],
-    "aliases": ["fiji", "nadi", "mamanuca"]
+    "highlights": [
+      "Mamanuca island hopping",
+      "Snorkelling the Coral Coast",
+      "Overwater bungalow resorts"
+    ],
+    "aliases": [
+      "fiji",
+      "nadi",
+      "mamanuca"
+    ],
+    "category": "beach",
+    "tags": [],
+    "topPick": false
+  },
+  {
+    "id": "gold-coast",
+    "name": "Gold Coast",
+    "country": "Australia",
+    "city": "Surfers Paradise",
+    "lat": -28.0167,
+    "lng": 153.4,
+    "summary": "Australia's Gold Coast mixes surf-city beaches with theme parks and a buzzing high-rise skyline.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Surfers_Paradise%2C_QLD_skyline.jpg/960px-Surfers_Paradise%2C_QLD_skyline.jpg",
+    "priceIndicative": "From $899 AUD per person, 5 nights",
+    "bestSeason": "September to November (spring)",
+    "highlights": [
+      "Surfers Paradise beach",
+      "Theme park precinct",
+      "Hinterland day trips"
+    ],
+    "aliases": [
+      "gold coast",
+      "surfers paradise"
+    ],
+    "category": "beach",
+    "tags": [
+      "city"
+    ],
+    "topPick": false
+  },
+  {
+    "id": "queenstown",
+    "name": "Queenstown",
+    "country": "New Zealand",
+    "city": "Queenstown",
+    "lat": -45.0312,
+    "lng": 168.6626,
+    "summary": "Queenstown is New Zealand's adventure capital, ringed by ski fields, alpine lakes, and adrenaline sports.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Queenstown_1_%288168013172%29.jpg/960px-Queenstown_1_%288168013172%29.jpg",
+    "priceIndicative": "From $1,749 AUD per person, 6 nights incl. flights",
+    "bestSeason": "June to September (ski season)",
+    "highlights": [
+      "Coronet Peak and The Remarkables",
+      "Lake Wakatipu cruises",
+      "Bungy jumping at Kawarau Gorge"
+    ],
+    "aliases": [
+      "queenstown",
+      "remarkables",
+      "coronet peak"
+    ],
+    "category": "ski",
+    "tags": [
+      "adventure"
+    ],
+    "topPick": true
+  },
+  {
+    "id": "niseko",
+    "name": "Niseko",
+    "country": "Japan",
+    "city": "Niseko",
+    "lat": 42.8048,
+    "lng": 140.6874,
+    "summary": "Niseko is famed for its deep, reliable powder snow, cosy onsens, and laid-back ski village life.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Niseko-Annupuri.JPG/960px-Niseko-Annupuri.JPG",
+    "priceIndicative": "From $2,099 AUD per person, 6 nights incl. flights",
+    "bestSeason": "December to February (peak powder)",
+    "highlights": [
+      "World-class powder skiing",
+      "Onsen hot springs",
+      "Village night skiing"
+    ],
+    "aliases": [
+      "niseko",
+      "hokkaido powder"
+    ],
+    "category": "ski",
+    "tags": [],
+    "topPick": false
+  },
+  {
+    "id": "dubai",
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "summary": "Dubai layers desert dunes and skydiving over the top of world-class shopping and record-breaking skylines.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/960px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+    "priceIndicative": "From $1,899 AUD per person, 6 nights incl. flights",
+    "bestSeason": "November to March (cooler season)",
+    "highlights": [
+      "Desert dune safari",
+      "Dubai Mall and souks",
+      "Burj Khalifa observation deck"
+    ],
+    "aliases": [
+      "dubai",
+      "burj khalifa"
+    ],
+    "category": "desert",
+    "tags": [
+      "shopping",
+      "city"
+    ],
+    "topPick": true
+  },
+  {
+    "id": "marrakech",
+    "name": "Marrakech",
+    "country": "Morocco",
+    "city": "Marrakech",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "summary": "Marrakech's maze-like souks and Sahara-edge dunes make it a feast of colour, spice, and desert adventure.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/960px-Djemaa_el_Fna.jpg",
+    "priceIndicative": "From $1,649 AUD per person, 7 nights incl. flights",
+    "bestSeason": "March to May, September to November",
+    "highlights": [
+      "Jemaa el-Fnaa souks",
+      "Atlas Mountains day trip",
+      "Sahara desert camp"
+    ],
+    "aliases": [
+      "marrakech",
+      "jemaa el-fnaa"
+    ],
+    "category": "desert",
+    "tags": [
+      "shopping",
+      "culture"
+    ],
+    "topPick": false
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "city": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "summary": "Singapore is a compact shopper's paradise of malls, hawker food, and futuristic gardens by the bay.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+    "priceIndicative": "From $999 AUD per person, 5 nights incl. flights",
+    "bestSeason": "Year-round (tropical climate)",
+    "highlights": [
+      "Orchard Road shopping",
+      "Gardens by the Bay",
+      "Hawker centre food trails"
+    ],
+    "aliases": [
+      "singapore",
+      "orchard road"
+    ],
+    "category": "shopping",
+    "tags": [
+      "city"
+    ],
+    "topPick": false
+  },
+  {
+    "id": "hong-kong",
+    "name": "Hong Kong",
+    "country": "China",
+    "city": "Hong Kong",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "summary": "Hong Kong stacks neon night markets and designer malls beneath a dramatic harbourfront skyline.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Hong_Kong_Harbour_Night_2019-06-11.jpg/960px-Hong_Kong_Harbour_Night_2019-06-11.jpg",
+    "priceIndicative": "From $1,049 AUD per person, 5 nights incl. flights",
+    "bestSeason": "October to December (mild and dry)",
+    "highlights": [
+      "Victoria Harbour skyline",
+      "Temple Street night market",
+      "Peak Tram views"
+    ],
+    "aliases": [
+      "hong kong",
+      "victoria harbour",
+      "temple street"
+    ],
+    "category": "shopping",
+    "tags": [
+      "city"
+    ],
+    "topPick": false
+  },
+  {
+    "id": "patagonia",
+    "name": "Patagonia",
+    "country": "Argentina",
+    "city": "El Calafate",
+    "lat": -50.3379,
+    "lng": -72.2648,
+    "summary": "Patagonia's glaciers and windswept trails make it one of the world's great wildlife and hiking frontiers.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Perito_Moreno_Glacier_2023.jpg/960px-Perito_Moreno_Glacier_2023.jpg",
+    "priceIndicative": "From $3,299 AUD per person, 8 nights incl. flights",
+    "bestSeason": "November to March (Southern Hemisphere summer)",
+    "highlights": [
+      "Perito Moreno Glacier trek",
+      "Torres del Paine hiking",
+      "Condor and guanaco spotting"
+    ],
+    "aliases": [
+      "patagonia",
+      "el calafate",
+      "perito moreno"
+    ],
+    "category": "adventure",
+    "tags": [
+      "wildlife"
+    ],
+    "topPick": false
+  },
+  {
+    "id": "everest-base-camp",
+    "name": "Everest Base Camp Trek",
+    "country": "Nepal",
+    "city": "Kathmandu",
+    "lat": 27.7172,
+    "lng": 85.324,
+    "summary": "The classic trek to Everest Base Camp climbs through Sherpa villages to the foot of the world's highest peak.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Khumbutse.jpg/960px-Khumbutse.jpg",
+    "priceIndicative": "From $2,899 AUD per person, 14 nights incl. flights",
+    "bestSeason": "March to May, September to November",
+    "highlights": [
+      "Namche Bazaar acclimatisation",
+      "Tengboche monastery",
+      "Kala Patthar sunrise view"
+    ],
+    "aliases": [
+      "everest base camp",
+      "kathmandu trek",
+      "namche bazaar"
+    ],
+    "category": "adventure",
+    "tags": [],
+    "topPick": false
+  },
+  {
+    "id": "kyoto",
+    "name": "Kyoto",
+    "country": "Japan",
+    "city": "Kyoto",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "summary": "Kyoto's temples, torii gates, and geisha districts hold Japan's most concentrated dose of tradition.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+    "priceIndicative": "From $2,199 AUD per person, 8 nights incl. flights",
+    "bestSeason": "March to May (cherry blossom), October to November (autumn colour)",
+    "highlights": [
+      "Fushimi Inari torii gates",
+      "Gion geisha district",
+      "Arashiyama bamboo grove"
+    ],
+    "aliases": [
+      "kyoto",
+      "fushimi inari",
+      "gion",
+      "arashiyama"
+    ],
+    "category": "culture",
+    "tags": [],
+    "topPick": true
+  },
+  {
+    "id": "rome",
+    "name": "Rome",
+    "country": "Italy",
+    "city": "Rome",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "summary": "Rome layers three thousand years of history from the Colosseum to the Vatican into one walkable city.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+    "priceIndicative": "From $2,349 AUD per person, 8 nights incl. flights",
+    "bestSeason": "April to June, September to October",
+    "highlights": [
+      "Colosseum and Roman Forum",
+      "Vatican Museums and Sistine Chapel",
+      "Trastevere evening food walk"
+    ],
+    "aliases": [
+      "rome",
+      "colosseum",
+      "vatican"
+    ],
+    "category": "culture",
+    "tags": [],
+    "topPick": false
+  },
+  {
+    "id": "serengeti",
+    "name": "Serengeti",
+    "country": "Tanzania",
+    "city": "Arusha",
+    "lat": -2.3333,
+    "lng": 34.8333,
+    "summary": "The Serengeti's endless plains host the Great Migration and some of the richest wildlife viewing on Earth.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Serengeti-Landscape-2012.JPG/960px-Serengeti-Landscape-2012.JPG",
+    "priceIndicative": "From $4,199 AUD per person, 9 nights incl. flights",
+    "bestSeason": "June to September (dry season, peak migration)",
+    "highlights": [
+      "Great Migration river crossings",
+      "Big Five game drives",
+      "Ngorongoro Crater day trip"
+    ],
+    "aliases": [
+      "serengeti",
+      "arusha",
+      "ngorongoro"
+    ],
+    "category": "wildlife",
+    "tags": [],
+    "topPick": true
+  },
+  {
+    "id": "galapagos",
+    "name": "Galápagos Islands",
+    "country": "Ecuador",
+    "city": "Puerto Ayora",
+    "lat": -0.9538,
+    "lng": -90.9656,
+    "summary": "The Galápagos put you face to face with giant tortoises, marine iguanas, and fearless island wildlife.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lobo_marino_%28Zalophus_californianus_wollebaeki%29%2C_Punta_Pitt%2C_isla_de_San_Crist%C3%B3bal%2C_islas_Gal%C3%A1pagos%2C_Ecuador%2C_2015-07-24%2C_DD_11.JPG/960px-Lobo_marino_%28Zalophus_californianus_wollebaeki%29%2C_Punta_Pitt%2C_isla_de_San_Crist%C3%B3bal%2C_islas_Gal%C3%A1pagos%2C_Ecuador%2C_2015-07-24%2C_DD_11.JPG",
+    "priceIndicative": "From $3,749 AUD per person, 9 nights incl. flights",
+    "bestSeason": "December to May (warm, calm seas)",
+    "highlights": [
+      "Giant tortoise reserves",
+      "Snorkelling with sea lions",
+      "Island-hopping cruise"
+    ],
+    "aliases": [
+      "galapagos",
+      "puerto ayora"
+    ],
+    "category": "wildlife",
+    "tags": [
+      "adventure"
+    ],
+    "topPick": false
+  },
+  {
+    "id": "tokyo",
+    "name": "Tokyo",
+    "country": "Japan",
+    "city": "Tokyo",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "summary": "Tokyo runs from neon megacity energy and department-store shopping to quiet shrines around every corner.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing%2C_Aerial.jpg/960px-Shibuya_Crossing%2C_Aerial.jpg",
+    "priceIndicative": "From $1,999 AUD per person, 7 nights incl. flights",
+    "bestSeason": "March to May, October to November",
+    "highlights": [
+      "Shibuya and Shinjuku nightlife",
+      "Tsukiji Outer Market food trail",
+      "Senso-ji temple"
+    ],
+    "aliases": [
+      "tokyo",
+      "shibuya",
+      "shinjuku"
+    ],
+    "category": "city",
+    "tags": [
+      "shopping",
+      "culture"
+    ],
+    "topPick": false
+  },
+  {
+    "id": "new-york",
+    "name": "New York City",
+    "country": "United States",
+    "city": "New York",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "summary": "New York packs Broadway shows, iconic skyline views, and world-class shopping into five buzzing boroughs.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/New_york_times_square-terabass.jpg/960px-New_york_times_square-terabass.jpg",
+    "priceIndicative": "From $2,499 AUD per person, 7 nights incl. flights",
+    "bestSeason": "April to June, September to November",
+    "highlights": [
+      "Times Square and Broadway",
+      "Central Park",
+      "Fifth Avenue shopping"
+    ],
+    "aliases": [
+      "new york",
+      "manhattan",
+      "times square"
+    ],
+    "category": "city",
+    "tags": [
+      "shopping"
+    ],
+    "topPick": true
   }
 ]

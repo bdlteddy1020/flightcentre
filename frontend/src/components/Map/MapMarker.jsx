@@ -21,12 +21,13 @@ const defaultIcon = L.icon({
 });
 
 const MapMarker = ({ destination }) => {
-  const { setSelectedDestinationId } = useSession();
+  const { setSelectedDestinationId, trackDestinationView } = useSession();
   const { openChatWithDestination } = useChatContext();
 
   const handleLearnMore = (id) => {
     setSelectedDestinationId(id);
     openChatWithDestination(id);
+    trackDestinationView(id);
   };
 
   return (

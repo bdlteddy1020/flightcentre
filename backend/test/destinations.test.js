@@ -2,10 +2,10 @@ const request = require('supertest');
 const app = require('../app');
 
 describe('GET /api/destinations', () => {
-  it('returns the 3 seeded destinations with lat/lng', async () => {
+  it('returns the seeded destinations with lat/lng', async () => {
     const res = await request(app).get('/api/destinations');
     expect(res.status).toBe(200);
-    expect(res.body).toHaveLength(3);
+    expect(res.body).toHaveLength(18);
     res.body.forEach((d) => {
       expect(typeof d.lat).toBe('number');
       expect(typeof d.lng).toBe('number');

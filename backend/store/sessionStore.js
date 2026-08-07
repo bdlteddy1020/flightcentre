@@ -34,6 +34,30 @@ const setSelectedDestination = (id, destinationId) => {
   return session;
 };
 
+const recordCategoryClick = (id, category) => {
+  const session = sessions.get(id);
+  if (!session) return undefined;
+  session.categoryClicks.push({ category, ts: Date.now() });
+  session.lastActiveAt = Date.now();
+  return session;
+};
+
+const recordDestinationView = (id, destinationId) => {
+  const session = sessions.get(id);
+  if (!session) return undefined;
+  session.destinationsViewed.push({ destinationId, ts: Date.now() });
+  session.lastActiveAt = Date.now();
+  return session;
+};
+
+const recordWheelSpin = (id, destinationId, category) => {
+  const session = sessions.get(id);
+  if (!session) return undefined;
+  session.wheelSpins.push({ destinationId, category, ts: Date.now() });
+  session.lastActiveAt = Date.now();
+  return session;
+};
+
 // Light reset: wipes chat history only, keeps selectedDestinationId (and the session itself).
 const clearHistory = (id) => {
   const session = sessions.get(id);
@@ -64,6 +88,9 @@ module.exports = {
   touch,
   appendTurn,
   setSelectedDestination,
+  recordCategoryClick,
+  recordDestinationView,
+  recordWheelSpin,
   clearHistory,
   clearAll,
   sweepIdleSessions,
